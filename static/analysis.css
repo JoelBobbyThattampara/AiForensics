@@ -1,0 +1,52 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: #0b1220;
+    color: #e2e8f0;
+}
+
+.topbar {
+    padding: 10px 20px;
+    background: #0f172a;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.toolbar button {
+    margin-right: 10px;
+    background: #1e293b;
+    border: none;
+    color: #e2e8f0;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.workspace {
+    display: flex;
+    height: calc(100vh - 50px);
+}
+
+.tree-panel {
+    width: 250px;
+    border-right: 1px solid rgba(255,255,255,0.05);
+    padding: 15px;
+}
+
+.file-panel {
+    flex: 1;
+    padding: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+tr:hover {
+    background: #1e293b;
+}

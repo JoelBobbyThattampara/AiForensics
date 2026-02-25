@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Forensic Workbench – New Case</title>
+
+  <!-- Correct Flask Static CSS -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='upload.css') }}">
+</head>
+<body>
+  
+  <header class="topbar">
+    <div class="logo">
+      🛡️ <span>Forensic Workbench</span>
+      <small>— New Case</small>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Upload Box -->
+    <div class="upload-box">
+        <div class="upload-icon">📄</div>
+        <h2>Select Disk Image</h2>
+        <p>Supported: .dd, .img, .E01, .raw</p>
+
+        <!-- IMPORTANT: id must be fileInput -->
+        <input type="file" id="fileInput" accept=".dd,.img,.e01,.raw">
+    </div>
+
+    <!-- File Result Card -->
+    <div class="file-card" id="fileCard" style="display:none; margin-top:30px;">
+      
+      <div class="file-header">
+        <div class="file-icon">💾</div>
+        <div>
+          <div class="file-name" id="fileName"></div>
+          <div class="file-meta" id="fileSize"></div>
+          <div class="integrity-ok">Hash Calculated Successfully</div>
+        </div>
+      </div>
+
+      <div class="hash-row">
+        <label>MD5</label>
+        <input type="text" id="md5" readonly>
+      </div>
+
+      <div class="hash-row">
+        <label>SHA1</label>
+        <input type="text" id="sha1" readonly>
+      </div>
+
+      <div class="hash-row">
+        <label>SHA256</label>
+        <input type="text" id="sha256" readonly>
+      </div>
+
+    </div>
+    <section class="case-details">
+
+  <h3>Case Details</h3>
+
+  <div class="form-row">
+    
+    <div class="form-group">
+      <label>CASE NAME</label>
+      <input 
+        type="text" 
+        id="caseName"
+        placeholder="e.g. Corporate Intrusion Investigation">
+    </div>
+
+    <div class="form-group">
+      <label>INVESTIGATOR</label>
+      <input 
+        type="text" 
+        id="investigator"
+        placeholder="e.g. Agent Sarah Chen"
+        >
+    </div>
+
+  </div>
+
+</section>
+  <div class="actions" id="actionsSection" style="display:none;">
+  <button class="begin-btn" id="beginBtn">
+    Begin Analysis
+  </button>
+  </div>
+  </main>
+
+ <script src="{{ url_for('static', filename='js/upload.js') }}"></script>
+</body>
+</html>

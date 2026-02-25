@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>ForensicsPro – Digital Forensics Investigation Suite</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-icon">🛡️</div>
+      <span class="brand-name">ForensicsPro</span>
+    </div>
+
+    <nav class="nav-links">
+      <a href="#">Documentation</a>
+      <a href="#">About</a>
+      <a href="{{ url_for('upload_page') }}" class="nav-btn">
+        Open Workbench →
+      </a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <main class="hero">
+    <div class="version-pill">
+      <span class="dot"></span>
+      Version 1.0 — Phase 1 Release
+    </div>
+
+    <h1>
+      Digital Forensics<br />
+      <span>Investigation Suite</span>
+    </h1>
+
+    <p class="subtitle">
+      Professional-grade disk image analysis, artifact exploration, and automated threat
+      assessment — built for investigators who demand precision.
+    </p>
+
+    <div class="hero-actions">
+      <a href="{{ url_for('upload_page') }}" class="primary-btn">
+        💼 New Investigation →
+      </a>
+    </div>
+  </main>
+
+</body>
+</html>
