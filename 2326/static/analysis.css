@@ -1,0 +1,92 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: #0b1220;
+    color: #e2e8f0;
+}
+
+.topbar {
+    padding: 10px 20px;
+    background: #0f172a;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.toolbar button {
+    margin-right: 10px;
+    background: #1e293b;
+    border: none;
+    color: #e2e8f0;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.workspace {
+    display: flex;
+    height: calc(100vh - 50px);
+}
+
+.tree-panel {
+    width: 250px;
+    border-right: 1px solid rgba(255,255,255,0.05);
+    padding: 15px;
+}
+
+.file-panel {
+    flex: 1;
+    padding: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+tr:hover {
+    background: #1e293b;
+}
+
+
+.file-panel {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    overflow: hidden;
+}
+
+/* Top File List */
+.file-list-section {
+    flex: 1;
+    overflow: auto;
+}
+
+/* Bottom Hex Section */
+.hex-section {
+    height: 40%;
+    background: #0f172a;
+    border-top: 1px solid rgba(255,255,255,0.08);
+    display: flex;
+    flex-direction: column;
+}
+
+.hex-header {
+    padding: 8px 12px;
+    background: #111827;
+    font-weight: 500;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.hex-viewer {
+    flex: 1;
+    padding: 12px;
+    overflow: auto;
+    font-family: monospace;
+    font-size: 13px;
+    white-space: pre;
+}

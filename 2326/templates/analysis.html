@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ForensicsPro – Analysis</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='analysis.css') }}">
+</head>
+<body>
+
+<div class="topbar">
+    <div class="toolbar">
+        <button>Open Disk Image</button>
+        <button>Case Info</button>
+        <button>Verify Hashes</button>
+        <button>Search</button>
+        <button>Export Report</button>
+    </div>
+</div>
+
+<div class="workspace">
+
+    <!-- Left Panel -->
+    <div class="tree-panel">
+        <h3>Evidence Tree</h3>
+        <ul id="evidenceTree">
+            <li onclick="loadFolder('/')">📁 Root</li>
+        </ul>
+    </div>
+
+   <!-- Right Panel -->
+<div class="file-panel">
+
+    <!-- TOP: File Listing -->
+    <div class="file-list-section">
+        <h3 id="currentPath">/</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Size</th>
+                </tr>
+            </thead>
+            <tbody id="fileTable"></tbody>
+        </table>
+    </div>
+
+    <!-- BOTTOM: Hex Viewer -->
+    <div class="hex-section">
+        <div class="hex-header">
+            <span>Hex View</span>
+        </div>
+        <pre id="hexViewer" class="hex-viewer">
+    Select a file to view hex...
+            </pre>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/analysis.js') }}"></script>
+
+</body>
+</html>
